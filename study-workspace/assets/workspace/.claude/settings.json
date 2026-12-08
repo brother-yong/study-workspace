@@ -1,0 +1,15 @@
+{
+  "model": "opus",
+  "hooks": {
+    "UserPromptSubmit": [
+      {
+        "hooks": [
+          {
+            "type": "command",
+            "command": "echo 'NO EM DASHES in this reply. Not the long dash, not an en dash between words, not a double hyphen standing in for one. Use a comma, a colon, a full stop or brackets instead.'"
+          }
+        ]
+      }
+    ]
+  }
+}

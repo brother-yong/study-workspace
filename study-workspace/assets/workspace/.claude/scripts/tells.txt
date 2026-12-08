@@ -1,0 +1,75 @@
+# Phrase-level AI tells. One pattern per line, matched case-insensitively.
+# Phrases only: words with a legitimate technical use (streamline, holistic,
+# robust, utilise) are deliberately absent, because banning real vocabulary buys
+# circumlocution. Judgement calls live in CLAUDE.md; this file is the mechanical half.
+navigate the complexit
+dive into
+in today's fast-paced
+in an era of
+it is important to note
+it is worth noting
+it should be noted
+plays a vital role
+plays a key role
+plays a significant role
+cannot be overstated
+at its core
+double-edged sword
+sheds light on
+shed light on
+paving the way
+pave the way
+serves as a
+stands out as
+the real question is
+not only
+in summary
+in conclusion
+overall, this demonstrates
+reflects broader trends
+reflects a broader
+marks a shift
+ever-evolving
+ever-changing
+multifaceted
+game-changer
+game changer
+moving forward
+when it comes to
+as we move forward
+it is clear that
+a wide range of
+a myriad of
+plethora
+delve
+showcase
+tapestry
+garner
+commendable
+meticulous
+intricacies
+embark
+boast
+intricate
+realm
+resonate
+testament
+underscore
+vibrant
+aligns with
+bolster
+changing landscape
+crucial
+diverse array
+emphasizing
+enduring
+evolving landscape
+foster
+groundbreaking
+highlighting
+highlights
+interplay
+natural beauty
+pivotal
+renowned
+rich heritage
