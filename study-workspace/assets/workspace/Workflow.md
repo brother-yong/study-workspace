@@ -9,39 +9,34 @@ Folder guides apply within those rules. Direct student instructions take precede
 `/draft <assignment>` follows [.claude/skills/draft/SKILL.md](.claude/skills/draft/SKILL.md)
 and enforces the two stops. The AI-use policy from the brief governs every step.
 
-The default is the lean run in pipeline-rules, which skips the hash, handoff, evidence-refresh and
-split-verdict steps below unless the student asks for the full audit trail.
+This is the lean run, the default in pipeline-rules ("Lean run (default)"):
 
 ```
-Read brief and AI policy
+Read brief, lecturer decks and AI policy (clarifications saved into the brief file)
   -> module briefing with source proof
   -> research if needed
-  -> voice evidence/spec, when available
+  -> voice spec, when available
   -> planner + deliverable mode
   -> STOP 1: student approves the saved plan
   -> draft or permitted study scaffold
   -> fact-checker + challenger, independent read-only checks
-  -> accepted findings and marker disposition under shared rules
+  -> objectively correct fixes applied, one scoped fact-check, then stop
   -> permitted prose editing only: condenser -> humanizer once per unchanged passage
-  -> content vetting -> CONTENT PASS or findings
-  -> STOP 2: student receives evidence and approves content
-  -> marker disposition -> approved final snapshot
-  -> export -> layout -> final file verification -> DELIVERY PASS
-  -> typed-back comparison when the student retypes
+  -> export -> layout (clean-freak)
+  -> one vetter pass on the finished file
+  -> STOP 2: student gets the count, findings and numbered marker checklist
+  -> student's final or retyped text compared with the last workspace version
+  -> submission confirmed -> feedback pending -> mark and feedback logged as lessons
 ```
 
-Content vetting does not require an export. Delivery verification checks the final exported file
-after layout. A CONTENT PASS is not a claim that an unverified delivery file is ready.
 Restricted AI use follows its exact permitted scope; a study scaffold never receives prose
 humanisation. See the shared AI-use contract before routing either style role.
-See **Artifact authority and delivery contract** and **Verification evidence** in the shared
-rules for the exact requirements, findings policy and permitted repairs.
+The fact-checker's claim and source record is `<name>-fact-check.md`, and every edit is logged
+in `<name>-changes.md`, both in `Modules/<module>/Work/<assignment folder>/`.
 
-Record authority, plan/mode, source evidence, counts, marker disposition, snapshot/export
-paths and hashes in `Modules/<module>/Work/<assignment folder>/<name>-handoff.md`.
-The independent claim/source record is `<name>-fact-check.md`.
-Compare `<name>-typed.md` against the exact approved final snapshot path recorded in the
-handoff, rather than assuming an older file named `-final.md` is current.
+**Full audit trail, only when the student asks:** SHA256 hashes, frozen verified copies,
+`<name>-handoff.md`, the post-style evidence refresh, a separate final snapshot and split CONTENT
+and DELIVERY verdicts. See **Artifact authority and delivery contract** in the shared rules.
 
 ## Steps and governing files
 

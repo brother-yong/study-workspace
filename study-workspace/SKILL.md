@@ -26,12 +26,18 @@ Look for `.claude/student-profile.md` in the current folder.
 
 Students lose time when setup fails halfway, so check these first and say plainly what is missing:
 
-1. **Runtime.** The pipeline needs Claude Code (the desktop app's Code tab or the terminal), because
-   it launches helper agents. The test: your tool list has a tool for launching subagents (named
-   Agent or Task). If it does not (for example plain claude.ai chat), stop and give these steps:
-   download the Claude desktop app from claude.ai/download and install it; sign in; click **Code**
-   at the top of the app; choose or create an empty folder for the workspace (for example
-   `Uni Workspace` in Documents); then say "set up my study workspace" there.
+1. **Runtime.** The pipeline works best in Claude Code (the desktop app's Code tab or the
+   terminal), because it launches helper agents. The test: your tool list has a tool for launching
+   subagents (named Agent or Task).
+   - **Claude Code:** carry on.
+   - **Codex** (or another coding agent that can run commands and write files): carry on, and say
+     once, plainly: "Codex reads the rules from AGENTS.md. It may not have helper agents or the
+     Opus and Sonnet split, so the checks can run in this same chat, which makes them weaker than
+     independent checks. Claude Code is the tested setup."
+   - **Plain chat that cannot run commands or write files** (for example claude.ai chat): stop and
+     give these steps: download the Claude desktop app from claude.ai/download and install it; sign
+     in; click **Code** at the top of the app; choose or create an empty folder for the workspace
+     (for example `Uni Workspace` in Documents); then say "set up my study workspace" there.
 2. **Folder.** Tell the student, in words, which folder the workspace will be built in (for
    example "the Uni Workspace folder in your Documents"), not as a raw path. If the folder already
    holds unrelated files, suggest making a new empty folder (for example `Uni Workspace`) and
@@ -113,6 +119,8 @@ End with these three lines, adapted to their setup:
    and the `/draft` command load. In the model picker choose Opus for the main chat. (If their
    plan does not offer Opus, say so plainly: the workspace still runs, but it was designed for
    Opus to plan and check, so checks on a smaller model are weaker.)
+   In Codex instead: start a new Codex session in the workspace folder so it reads AGENTS.md, and
+   type commands like "draft <module> A1" in plain words (Codex reads `.claude/skills/` when asked).
 2. Add your files using the checklist.
 3. Then try: "make study notes for <first module> week 1", or "/draft <module> A1" once a brief
    is saved.

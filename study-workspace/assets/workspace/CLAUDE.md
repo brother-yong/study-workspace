@@ -155,6 +155,12 @@ marking it done. Only the student's word permits done status. Update the resolve
 "Last updated" date, clearing confirmed markers, in the same turn. Infrastructure maintenance does
 not change assessment status or submitted work.
 
+**Ask for marks and feedback.** When a row moves to done, add "feedback pending" to its evidence.
+From two weeks after its due date, at the start of each session, ask once (batched with any status
+question): "Got your mark or feedback for <task> yet? Paste it, or save it as `feedback.md` in its
+`Work/` folder." When it arrives, run "Learning from marks and feedback" the same turn and clear
+"feedback pending". Stop asking for a row once the student says no feedback is coming.
+
 ## Workflow
 
 `/draft <assignment>` runs `.claude/skills/draft/SKILL.md`. The default is the lean run below, in
@@ -165,7 +171,8 @@ Tell the student the current step plainly.
    lecturer assignment guidance. The brief and that guidance both live in `Modules/<module>/Briefs/`. Quote exact AI policy and record explicit
    word-count basis/range and source/cover requirements. Contradictory or unstated important rules
    go to the student. A deck rule that would block the work may be recycled from an old semester:
-   have the student confirm it with the lecturer first.
+   have the student confirm it with the lecturer first. Every clarification the student relays goes
+   into the assignment's brief file, dated and attributed, the same turn (Brief Reader step 2).
 2. **Load the module.** Launch module-briefer for the module and topic. Report sources actually
    read. Decks are preferred; a missing required deck is a STOP unless the brief/student explicitly
    accepts provenanced notes under the shared source contract. Never assert an unopened deck read.

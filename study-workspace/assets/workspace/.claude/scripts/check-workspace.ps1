@@ -39,7 +39,7 @@ foreach ($r in $table.Keys) {
 if ($script:fails -eq $before) { Ok "$($agents.Count) role files match the CLAUDE.md model table and each sets an effort level." }
 
 # 2. Dead paths: every workspace path named in a rule file exists (or sits under _archive).
-$ruleFiles = @('CLAUDE.md', 'Workflow.md', 'HOW-TO-USE.md') | ForEach-Object { Join-Path $root $_ }
+$ruleFiles = @('CLAUDE.md', 'AGENTS.md', 'Workflow.md', 'HOW-TO-USE.md') | ForEach-Object { Join-Path $root $_ }
 $ruleFiles += @(Get-ChildItem (Join-Path $root '.claude') -Filter *.md -ErrorAction SilentlyContinue).FullName
 $ruleFiles += $agents.FullName
 $ruleFiles += @(Get-ChildItem (Join-Path $root '.claude/skills') -Recurse -Filter SKILL.md -ErrorAction SilentlyContinue).FullName
@@ -91,7 +91,7 @@ foreach ($i in $all) {
     }
 }
 $allowedRoot = '.claude', '.obsidian', '.git', '.gitignore', 'Modules', 'My Writing', 'Templates',
-               'CLAUDE.md', 'HOW-TO-USE.md', 'Tracker.md', 'Workflow.md'
+               'AGENTS.md', 'CLAUDE.md', 'HOW-TO-USE.md', 'Tracker.md', 'Workflow.md'
 foreach ($i in Get-ChildItem -LiteralPath $root -Force) {
     if ($i.Name -notin $allowedRoot) { Warn "Unexpected item in the workspace root: $($i.Name)" }
 }

@@ -31,6 +31,12 @@ exactly. You do **not** write the assignment here. You only extract and clarify 
    semester. A slide can say "No use of AI" while the lecturer confirms that slide is stale.
    Nobody acts on a contested rule until the student confirms it. If no deck is named for
    the assignment, say so in the brief.
+
+   **Record every clarification in the brief file.** When the student relays an answer from the
+   lecturer (or settles an ambiguity themselves), write it into the AI-use line or the matching
+   schema line of `<short-assignment-name>-brief.md`, with the date and who said it, for example
+   "Deck slide 12 says no AI; lecturer confirmed it is recycled and AI is allowed (student, <date>)".
+   A clarification that lives only in chat or the lead's memory is invisible to every role.
 3. **Extract the brief** into the schema below.
 4. **Save it** as `Modules/<module>/Briefs/<short-assignment-name>-brief.md` so the drafter and the module
    step can reuse it without re-reading the source.

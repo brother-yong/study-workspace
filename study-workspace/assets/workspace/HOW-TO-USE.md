@@ -38,23 +38,21 @@ files. Ask for the full audit trail if you want it.
    pipeline saves its plans, drafts and checks in `Work/<assignment>/` of the same module.
 2. Name the assignment and the file to work on, including whether it is your writing or an
    AI-assisted draft. The brief's exact AI-use policy decides what help is permitted.
-3. Review the saved plan at **STOP 1** and approve it before drafting.
-4. Read the content-vetting findings at **STOP 2**, including the verified count, source links
-   and unresolved markers. A content pass covers the saved draft; it does not verify an export.
-5. Resolve markers or explicitly accept the recorded outstanding limitations. Approve the content
-   so a final snapshot can be saved.
-6. Export in the brief's required format, apply layout, then verify the actual final file.
-   A delivery pass follows that final check.
-7. If you retype into your university's submission system, copy the finished text back into
-   `Modules/<module>/Work/<assignment folder>/<name>-typed.md`. It is compared with the exact approved final snapshot
-   path recorded in `<name>-handoff.md`.
+3. If the lecturer answers a question about the assignment (AI use, sections, word count), tell
+   the workspace. It goes into the brief file so every role sees it.
+4. Review the saved plan at **STOP 1** and approve it before drafting.
+5. The draft is checked, cut, exported and laid out, then the vetter checks the finished file once.
+   At **STOP 2** you get the actual word count, findings and a numbered list of open markers.
+6. Resolve the markers or accept them. A file with unresolved GAP or CHECK markers is not ready.
+7. If you edit the Word file or retype into your university's submission system, give the
+   workspace your final text (paste it, or save it as
+   `Modules/<module>/Work/<assignment folder>/<name>-typed.md`). It is compared with the last
+   workspace version and your changes teach the style log.
+8. Confirm when you have submitted. Once your mark and feedback are out, paste them in or save
+   them as `feedback.md` in the assignment's `Work/` folder; the workspace also asks for them.
 
-The handoff records the designated authoritative source, approved plan and mode, count basis,
-marker decisions, final snapshot/export paths and verification. Choose the recorded deliverable
-instead of assuming every file in `Work/` is ready to submit.
-
-When you get a mark or feedback, tell the workspace. It records what the feedback teaches so later
-work improves.
+Ask for the full audit trail (hashes, handoff file, separate content and delivery verdicts) only
+if you want it.
 
 ## References, visuals and formats
 

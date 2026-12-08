@@ -3,6 +3,8 @@
 Last updated: {{TODAY}} (workspace set up)
 Briefs live in each module's `Briefs/` folder and work in its `Work/` folder, under [Modules](Modules/).
 Lines marked **(confirm)** are guesses from file evidence, not something the student has stated.
+A done row says "feedback pending" until the mark and feedback are logged (see CLAUDE.md,
+"Assignment status").
 
 Update this file whenever an assignment moves. See [[Workflow]] for the pipeline.
 

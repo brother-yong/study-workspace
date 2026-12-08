@@ -71,6 +71,22 @@ Then try:
 - "/draft <module> A1" once a brief is saved
 - "run the health check" if anything seems off
 
+It also asks for your marks and lecturer feedback after each assignment, and turns them into
+lessons so the next assignment avoids the same problems.
+
+## Using Codex instead
+
+The workspace also runs in OpenAI's Codex, which reads the rules from an `AGENTS.md` file the
+setup creates.
+
+1. Copy the `study-workspace` folder into your Codex skills folder: `%USERPROFILE%\.codex\skills`
+   on Windows, `~/.codex/skills` on Mac (make the `skills` folder if it is missing).
+2. Restart Codex, open an empty folder, and say: **set up my study workspace**
+
+The catches: Codex may not have helper agents, so the checks can run in the same chat that wrote
+the work, which makes them weaker. The Opus and Sonnet split does not apply. Claude Code is the
+tested setup; Codex is not tested yet.
+
 ## Please read
 
 - **You are responsible for following your university's rules.** This tool checks each brief's
