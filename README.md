@@ -47,6 +47,9 @@ AI detectors.
 Put lecture slides (PDF) in `Slides/`, briefs and rubrics in `Briefs/`, and 3 or more pieces of
 your own writing in `My Writing/samples/`. Then try "make study notes for <module> week 1".
 
+You never need to make or convert .md files. Just drop in PDFs, and Claude writes the notes.
+PowerPoint files: save them as PDF first (File > Export > Create PDF).
+
 ## Please read
 
 - **You are responsible for following your university's academic integrity rules.** You decide

@@ -16,8 +16,9 @@ you have read.
 
 ## Source provenance
 
-Open the relevant readable source before writing. For a PowerPoint deck, request a PDF export
-if it cannot be read. Record the exact source path, title, pages/slides actually read and date.
+Open the relevant readable source before writing. If the student gives a PowerPoint file
+(`.pptx`) that cannot be read, tell them in one plain line how to save it as a PDF (PowerPoint:
+File > Export > Create PDF; Google Slides: File > Download > PDF) and where to put it, then wait. Record the exact source path, title, pages/slides actually read and date.
 Never claim an absent original deck was read because a saved note names it.
 
 If the student explicitly asks to organise existing saved notes, label the result notes-derived,

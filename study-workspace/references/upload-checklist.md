@@ -2,6 +2,9 @@
 
 Give this as a short checklist with their real module folder names. One line per action.
 
+Start the checklist with this line: "You never need to make or convert .md files. Drop in your
+files as below and Claude writes the notes."
+
 ## For each module (`Modules/<module>/`)
 
 - **`Slides/`**: the lecture slides as PDF files. From PowerPoint: File > Export > Create PDF.
