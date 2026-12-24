@@ -11,7 +11,7 @@ Question: **$ARGUMENTS**
 No arguments given: reasoning mode stays on for the rest of the conversation, until the student says
 "stop think" or "normal mode". Arguments given: applies to this answer, then off.
 
-This is conversation, not coursework. Never touches `Modules/<module>/Work/`, never runs a pipeline agent,
+This is conversation, not coursework. Never touches `Modules/<module>/Assignment/`, never runs a pipeline agent,
 never starts a draft. A `/think` question that turns out to be assignment work: say so and point at
 `/draft` instead.
 

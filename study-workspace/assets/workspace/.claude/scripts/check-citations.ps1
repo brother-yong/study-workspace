@@ -19,7 +19,7 @@
   style there; if the brief or your style guide differs, its rules win over this script.
 
 .EXAMPLE
-  pwsh -File .claude/scripts/check-citations.ps1 "Modules/ABC1001 - Example Module/Work/A1/draft.md"
+  pwsh -File .claude/scripts/check-citations.ps1 "Modules/ABC1001 - Example Module/Assignment/A1/draft.md"
 
 .NOTES
   Self-test: pwsh -File .claude/scripts/check-citations.ps1 -SelfTest

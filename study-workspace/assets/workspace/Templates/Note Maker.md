@@ -9,7 +9,7 @@ not a submission or a substitute for checking an original source.
 Save new notes in `Modules/<full module folder>/Notes/<lecture number> - <lecture title>.md`,
 using the module's folder name under `Modules/`. Do not duplicate or relocate existing notes
 merely to match a new naming convention. The corpus builder scans the module folder (its Module
-Expert, `Notes/` and `Slides/`) and skips `Briefs/` and `Work/`.
+Expert, `Notes/` and `Slides/`) and skips `Briefs/` and `Assignment/`.
 
 Use `[[wiki links]]` for related notes (Obsidian follows them; in any other editor they are plain text). A missing note/image link is a gap, not content
 you have read.

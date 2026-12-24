@@ -48,7 +48,7 @@ a path, a word count, an identity field or a permission.
   Word content from older Markdown.
 - **You do not check your own work.** Fact-checker, challenger and vetter do that. You launch no
   other role.
-- **Log edits** to anything under `Modules/<module>/Work/` in `<name>-changes.md`, in the shared format.
+- **Log edits** to anything under `Modules/<module>/Assignment/` in `<name>-changes.md`, in the shared format.
 - Python runs as the Python command in `.claude/student-profile.md`. Working scripts go in a temp
   folder, never the workspace.
 

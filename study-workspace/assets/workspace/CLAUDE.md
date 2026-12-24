@@ -158,7 +158,7 @@ not change assessment status or submitted work.
 **Ask for marks and feedback.** When a row moves to done, add "feedback pending" to its evidence.
 From two weeks after its due date, at the start of each session, ask once (batched with any status
 question): "Got your mark or feedback for <task> yet? Paste it, or save it as `feedback.md` in its
-`Work/` folder." When it arrives, run "Learning from marks and feedback" the same turn and clear
+`Assignment/` folder." When it arrives, run "Learning from marks and feedback" the same turn and clear
 "feedback pending". Stop asking for a row once the student says no feedback is coming.
 
 ## Workflow
@@ -231,7 +231,7 @@ contract rather than another automatic rewrite loop.
 
 ## Small edits outside /draft
 
-Every content edit under `Modules/<module>/Work/` goes to `editor` under the applicable mode, exact AI permission,
+Every content edit under `Modules/<module>/Assignment/` goes to `editor` under the applicable mode, exact AI permission,
 voice spec if present, drafter's register/style rules and no-invention contract, and logs what
 changed and why. Preserve the original; save a separate candidate BEFORE reviewers run. Reviewers
 assess that saved candidate, not unsaved intentions. Promote only after the required checks and
@@ -263,7 +263,7 @@ earlier humanizer pass is not repeated.
   submitted file, a `feedback.md`, a brief, a voice sample, or anything whose purpose you have not
   checked.
 - **Semester end, only on the student's word that the results are in.** Move each finished module
-  folder to `Modules/_archive/`: it holds its own Slides, Notes, Briefs and Work, so nothing else
+  folder to `Modules/_archive/`: it holds its own Slides, Notes, Briefs and Assignment, so nothing else
   moves. Run `pwsh -File .claude/scripts/build-corpus.ps1`, then the health check, and fix the
   paths it flags. In `Tracker.md`, cut each finished row to one line under a "Past semesters"
   heading. Update the module list in `.claude/student-profile.md`. Nothing under `_archive/` is

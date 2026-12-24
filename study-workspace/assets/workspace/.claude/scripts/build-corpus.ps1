@@ -1,7 +1,7 @@
 # Build module-specific terminology screening aids from saved Markdown notes.
 # Original decks are not extracted or verified by this script.
 # Eligible sources: each Modules/<full module>/ folder, scanned recursively (its Module Expert
-# file, Notes/ and Slides/), EXCLUDING its Briefs/ and Work/ subfolders.
+# file, Notes/ and Slides/), EXCLUDING its Briefs/ and Assignment/ subfolders.
 # Highlights are the primary term signal; headings are a weaker fallback.
 # Rebuild every run so note edits and deletions cannot leave stale terms.
 # -Force remains accepted for compatibility; every run already rebuilds.
@@ -36,7 +36,7 @@ foreach ($moduleFolder in $moduleFolders) {
   $outFile = Join-Path $corpusDir "$module-terms.txt"
   $manifestFile = Join-Path $corpusDir "$module-sources.json"
 
-  # The module folder is the only source root. Its Briefs/ and Work/ subfolders are not study notes.
+  # The module folder is the only source root. Its Briefs/ and Assignment/ subfolders are not study notes.
   $sourceRoots = [System.Collections.Generic.HashSet[string]]::new([System.StringComparer]::OrdinalIgnoreCase)
   $null = $sourceRoots.Add($moduleFolder.FullName)
 
@@ -49,7 +49,7 @@ foreach ($moduleFolder in $moduleFolders) {
       if (@($directoryParts | Where-Object { $_.StartsWith('.') -or $_ -match $excludedDirectory }).Count -gt 0) {
         continue
       }
-      if ($directoryParts.Count -gt 0 -and $directoryParts[0] -match '(?i)^(?:Briefs|Work)$') { continue }
+      if ($directoryParts.Count -gt 0 -and $directoryParts[0] -match '(?i)^(?:Briefs|Assignment)$') { continue }
       $null = $filePaths.Add($file.FullName)
     }
   }

@@ -11,7 +11,7 @@
   when -Title is given. Nothing else in the package is rewritten.
 
 .EXAMPLE
-  pwsh -File .claude/scripts/set-docprops.ps1 "Modules/ABC1001 - Example Module/Work/A1/report.docx" -Author "Confirmed Student Name"
+  pwsh -File .claude/scripts/set-docprops.ps1 "Modules/ABC1001 - Example Module/Assignment/A1/report.docx" -Author "Confirmed Student Name"
 
 .EXAMPLE
   pwsh -File .claude/scripts/set-docprops.ps1 *.docx, *.xlsx -Author "Jane Example"

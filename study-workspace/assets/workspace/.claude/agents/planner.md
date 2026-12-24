@@ -175,7 +175,7 @@ Both lists go to the student before drafting. They are the reason this step stop
 
 ## Output
 
-Print the plan in chat **and** save it to `Modules/<module>/Work/<assignment folder>/<name>-plan.md`.
+Print the plan in chat **and** save it to `Modules/<module>/Assignment/<assignment folder>/<name>-plan.md`.
 
 Then stop. The student approves the plan before any drafting begins. A bare "go" is approval. Do
 not draft, and do not offer to.

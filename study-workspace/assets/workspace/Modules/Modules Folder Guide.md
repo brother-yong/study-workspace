@@ -17,7 +17,7 @@ Step 2 of [[Workflow]].
     note-style summaries,
   - `Briefs/`: assignment briefs, rubrics, structured briefs, case files and lecturer assignment
     guidance,
-  - `Work/`: one subfolder per assignment (for example `A1 - essay proposal`) holding plans, drafts,
+  - `Assignment/`: one subfolder per assignment (for example `A1 - essay proposal`) holding plans, drafts,
     checks, final files and `feedback.md`.
 
 ## How the agent uses this
@@ -31,7 +31,7 @@ otherwise stop the topic. A saved slide reference does not prove the deck exists
 The briefing supports planning and drafting; independent fact-checker and vetter roles may still
 open the module folder and original sources. See `.claude/agents/module-briefer.md` for its complete
 source-proof and handoff contract. Study notes live in the module's `Notes/` folder; the corpus
-scans the module folder (Module Expert, `Notes/`, `Slides/`), skips `Briefs/` and `Work/`, and
+scans the module folder (Module Expert, `Notes/`, `Slides/`), skips `Briefs/` and `Assignment/`, and
 excludes guide/admin files.
 
 ## Excel and Solver
@@ -86,14 +86,14 @@ explicit instruction from the student overrides any of them.
 ## Setting up a new module
 
 1. Copy the `TEMPLATE` folder to `Modules/<CODE> - <Module Name>/` (just `<Module Name>` if it
-   has no code). It already holds `Slides/`, `Notes/`, `Briefs/` and `Work/`, each with a one-line
+   has no code). It already holds `Slides/`, `Notes/`, `Briefs/` and `Assignment/`, each with a one-line
    `README.md` that can stay.
 2. Rename `TEMPLATE Module Expert.md` to `<CODE> Module Expert.md` and change its first heading
    from `TEMPLATE` to the code. It works as-is otherwise; add module-specific notes if you like.
 3. Add the module to the module list in `.claude/student-profile.md` and a row to the module
    table in `Workflow.md`, in the same shape as the existing rows.
 4. Run the health check. Then tell the student what to drop in: slide PDFs into `Slides/`,
-   briefs into `Briefs/`. The pipeline writes plans, drafts and checks into `Work/<assignment>/`.
+   briefs into `Briefs/`. The pipeline writes plans, drafts and checks into `Assignment/<assignment>/`.
 5. Run `pwsh -File .claude/scripts/build-corpus.ps1` after adding, editing or deleting notes.
    It rebuilds module-specific terms and a note-source manifest; terms are screening aids, not source proof.
 

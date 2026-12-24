@@ -58,14 +58,14 @@ support is a gap for research or the student, never module theory from memory.
 ## Corpus use
 
 `build-corpus.ps1` scans eligible Markdown notes in the module folder (its Module Expert and
-`Notes/`, skipping `Briefs/` and `Work/`).
+`Notes/`, skipping `Briefs/` and `Assignment/`).
 It rebuilds on every run, including note deletions, and records the scanned note paths. Run it
 when notes change or the corpus is missing. Its highlights and headings aid terminology checks;
 they do not verify a source, and another module's terms do not prove this module taught a term.
 
 ## Output
 
-Save `Modules/<module>/Work/<assignment folder>/<name>-module-briefing.md` and return its path plus any blocking gap.
+Save `Modules/<module>/Assignment/<assignment folder>/<name>-module-briefing.md` and return its path plus any blocking gap.
 Use this structure:
 
 ```

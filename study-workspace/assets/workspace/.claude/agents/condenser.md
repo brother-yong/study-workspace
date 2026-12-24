@@ -68,7 +68,7 @@ is more substance, not less cutting, and that is the student's call.
 
 ## Output
 
-Edit in place. Append to `Modules/<module>/Work/<assignment folder>/<name>-changes.md` per `.claude/pipeline-rules.md`:
+Edit in place. Append to `Modules/<module>/Assignment/<assignment folder>/<name>-changes.md` per `.claude/pipeline-rules.md`:
 one line per cut with the **reason**, since that is the part the student reads to learn.
 
 Report: words before and after, the count of cuts by kind, every `<<< CUT?: >>>` you left, and

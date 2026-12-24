@@ -32,7 +32,7 @@ Read brief, lecturer decks and AI policy (clarifications saved into the brief fi
 Restricted AI use follows its exact permitted scope; a study scaffold never receives prose
 humanisation. See the shared AI-use contract before routing either style role.
 The fact-checker's claim and source record is `<name>-fact-check.md`, and every edit is logged
-in `<name>-changes.md`, both in `Modules/<module>/Work/<assignment folder>/`.
+in `<name>-changes.md`, both in `Modules/<module>/Assignment/<assignment folder>/`.
 
 **Full audit trail, only when the student asks:** SHA256 hashes, frozen verified copies,
 `<name>-handoff.md`, the post-style evidence refresh, a separate final snapshot and split CONTENT
@@ -82,7 +82,7 @@ checks because an edit is small.
 | [check-workspace.ps1](.claude/scripts/check-workspace.ps1) | Health check: role models, dead paths in the rule files, junk, tools, lead memory index |
 
 The corpus scans each `Modules/<full module>/` folder (its Module Expert, `Notes/` and `Slides/`),
-skipping its `Briefs/` and `Work/` subfolders and excluding guide/admin files.
+skipping its `Briefs/` and `Assignment/` subfolders and excluding guide/admin files.
 It rebuilds every run so edits and deletions are reflected. Highlights and headings are
 screening aids, not original slide verification; another module's list grants no permission
 to call a term taught in this module. Recheck highlighted terms after note changes.
@@ -93,7 +93,7 @@ to call a term taught in this module. Recheck highlighted terms after note chang
 |---|---|---|
 {{MODULE_ROWS}}
 
-Each module folder holds `Slides/`, `Notes/`, `Briefs/` and `Work/` beside its Module Expert file.
+Each module folder holds `Slides/`, `Notes/`, `Briefs/` and `Assignment/` beside its Module Expert file.
 Retired modules are under `Modules/_archive/`; use them only if the student names them.
 To add a module, follow [Modules Folder Guide](Modules/Modules%20Folder%20Guide.md) and
 [TEMPLATE Module Expert](Modules/TEMPLATE/TEMPLATE%20Module%20Expert.md), then add a row to the

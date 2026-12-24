@@ -85,7 +85,7 @@ policy, and it never writes banned graded work.
      "cover_page": "Required. Sample to be saved as Templates/Cover Page Sample.docx",
      "writing_samples": "4 past essays",
      "python": "python3",
-     "language": "Australian English",
+     "language": "British English",
      "notes": "anything else the student said that the agents should know",
      "modules": [
        {"code": "NURS2001", "name": "Acute Care Nursing"},
@@ -101,7 +101,7 @@ policy, and it never writes banned graded work.
    ```
 
    It copies the workspace files from `assets/workspace/`, writes `.claude/student-profile.md`,
-   makes one folder per module (with `Slides/`, `Notes/`, `Briefs/`, `Work/` and a Module Expert
+   makes one folder per module (with `Slides/`, `Notes/`, `Briefs/`, `Assignment/` and a Module Expert
    file) and fills the module table in `Workflow.md`. It never overwrites an existing file; it
    lists anything it skipped. Read its output and report any error plainly.
 

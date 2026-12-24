@@ -16,7 +16,7 @@ files as below and Claude writes the notes."
   assignment is clear, for example `A1 brief.pdf`, `A1 rubric.pdf`.
 - **`Notes/`**: leave empty. Ask Claude "make study notes for <module> week 3" and the notes land
   here. Any notes the student already has (Markdown or text) can go here too.
-- **`Work/`**: leave empty. The pipeline saves plans, drafts, checks and final files here, one
+- **`Assignment/`**: leave empty. The pipeline saves plans, drafts, checks and final files here, one
   subfolder per assignment.
 
 ## Once, for the whole workspace

@@ -7,7 +7,7 @@ university, course, referencing style, modules) are in `.claude/student-profile.
 ## Your modules
 
 Setup has already created one folder per module under `Modules/`, each with `Slides/`, `Notes/`,
-`Briefs/` and `Work/` and a Module Expert file. To add a module later, say "set up a new module"
+`Briefs/` and `Assignment/` and a Module Expert file. To add a module later, say "set up a new module"
 and give its code and name. Or do it by hand:
 
 1. Copy `Modules/TEMPLATE/` into a folder named for the module and rename its Module Expert file
@@ -23,7 +23,7 @@ What goes in each folder:
 - `Notes/`: your revision notes (`.md`). After adding, editing or deleting notes, rebuild the
   taught-term lists with `pwsh -File .claude/scripts/build-corpus.ps1`.
 - `Briefs/`: each assignment brief, case, rubric and any lecturer instructions for it.
-- `Work/`: one folder per assignment. The pipeline saves its plans, drafts and checks here.
+- `Assignment/`: one folder per assignment. The pipeline saves its plans, drafts and checks here.
 
 Saved notes can be used for an assignment when its brief or you explicitly accept that route.
 The handoff says which notes were read and which original sources were not checked.
@@ -35,7 +35,7 @@ By default the pipeline runs lean: one final check on the finished file and no h
 files. Ask for the full audit trail if you want it.
 
 1. Save the brief, case, rubric and lecturer instructions in the module's `Briefs/` folder. The
-   pipeline saves its plans, drafts and checks in `Work/<assignment>/` of the same module.
+   pipeline saves its plans, drafts and checks in `Assignment/<assignment>/` of the same module.
 2. Name the assignment and the file to work on, including whether it is your writing or an
    AI-assisted draft. The brief's exact AI-use policy decides what help is permitted.
 3. If the lecturer answers a question about the assignment (AI use, sections, word count), tell
@@ -46,10 +46,10 @@ files. Ask for the full audit trail if you want it.
 6. Resolve the markers or accept them. A file with unresolved GAP or CHECK markers is not ready.
 7. If you edit the Word file or retype into your university's submission system, give the
    workspace your final text (paste it, or save it as
-   `Modules/<module>/Work/<assignment folder>/<name>-typed.md`). It is compared with the last
+   `Modules/<module>/Assignment/<assignment folder>/<name>-typed.md`). It is compared with the last
    workspace version and your changes teach the style log.
 8. Confirm when you have submitted. Once your mark and feedback are out, paste them in or save
-   them as `feedback.md` in the assignment's `Work/` folder; the workspace also asks for them.
+   them as `feedback.md` in the assignment's `Assignment/` folder; the workspace also asks for them.
 
 Ask for the full audit trail (hashes, handoff file, separate content and delivery verdicts) only
 if you want it.
@@ -99,7 +99,7 @@ profile from them and uses it when drafting where AI drafting is permitted.
 | `Modules/<module>/Slides/` | Lecture decks (PDF), readings and reading lists |
 | `Modules/<module>/Notes/` | Revision notes, the lecture notes hub and cheat sheets |
 | `Modules/<module>/Briefs/` | Briefs, cases, rubrics, structured requirements and lecturer assignment guidance |
-| `Modules/<module>/Work/` | One folder per assignment: plans, drafts, source proof, findings, handoffs and deliverables |
+| `Modules/<module>/Assignment/` | One folder per assignment: plans, drafts, source proof, findings, handoffs and deliverables |
 | `Modules/TEMPLATE/`, `Modules/_archive/` | The blank module to copy, and finished modules |
 | `My Writing/` | Your writing samples, the measured voice profile (once built) and your edit lessons |
 | `Templates/` | Brief Reader, Note Maker, and the presentation and group-section modes |

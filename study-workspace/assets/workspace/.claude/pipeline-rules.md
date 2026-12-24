@@ -218,7 +218,7 @@ support; a failed URL does not prove a source false. Record access limits withou
 
 ## Changes log
 
-Each editing agent appends to `Modules/<module>/Work/<assignment folder>/<name>-changes.md`:
+Each editing agent appends to `Modules/<module>/Assignment/<assignment folder>/<name>-changes.md`:
 
 ```
 ## <agent>, <date>

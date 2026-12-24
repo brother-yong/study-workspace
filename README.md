@@ -32,7 +32,7 @@ The skill checks for both and walks you through installing them.
 
 ## What it does
 
-- Sets up one folder per module (`Slides`, `Notes`, `Briefs`, `Work`).
+- Sets up one folder per module (`Slides`, `Notes`, `Briefs`, `Assignment`).
 - Makes study notes from your own lecture slides.
 - Helps you plan and check your work, with separate agents for planning, fact-checking and a
   final check.

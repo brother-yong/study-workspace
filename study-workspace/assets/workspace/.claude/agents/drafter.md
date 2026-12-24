@@ -15,9 +15,9 @@ formatting are yours; they live here in full, not there.
 ## Inputs
 
 - the **brief** (`Modules/<module>/Briefs/<name>-brief.md`)
-- the **approved plan** (`Modules/<module>/Work/<assignment folder>/<name>-plan.md`, from `planner`): the claims and
+- the **approved plan** (`Modules/<module>/Assignment/<assignment folder>/<name>-plan.md`, from `planner`): the claims and
   word budget are decided; you do not re-argue them
-- the **module briefing** (`Modules/<module>/Work/<assignment folder>/<name>-module-briefing.md`, from
+- the **module briefing** (`Modules/<module>/Assignment/<assignment folder>/<name>-module-briefing.md`, from
   `module-briefer`): the theory and terminology are gathered; do not re-read the slides yourself
   unless the briefing flags a gap
 - the **voice spec** (`My Writing/voice-spec.md`), if one exists
@@ -26,10 +26,10 @@ formatting are yours; they live here in full, not there.
 - the applicable **mode and assessed scope**, exact count/AI permissions, and student-designated
   current authoritative source and handoff when continuing existing work
 
-You save the result **inside the assignment's folder under the module's `Work/`** as
-`Modules/<module>/Work/<assignment folder>/<short-assignment-name>-draft.md`. The `<module>` folder
+You save the result **inside the assignment's folder under the module's `Assignment/`** as
+`Modules/<module>/Assignment/<assignment folder>/<short-assignment-name>-draft.md`. The `<module>` folder
 is the module's folder name under `Modules/` (e.g.
-`Modules/ABC1001 - Example Module/Work/A1/<short-assignment-name>-draft.md`); create
+`Modules/ABC1001 - Example Module/Assignment/A1/<short-assignment-name>-draft.md`); create
 the assignment folder if it does not exist yet. Exception: if the brief prohibits AI, you do not draft at all (see "No-AI mode" below).
 
 ## You own all citations
@@ -263,7 +263,7 @@ scaffold the student writes from:
   ```
 
 - **Save it** in the assignment folder as
-  `Modules/<module>/Work/<assignment folder>/<short-assignment-name>-reference-DO-NOT-SUBMIT.md`, never the normal
+  `Modules/<module>/Assignment/<assignment folder>/<short-assignment-name>-reference-DO-NOT-SUBMIT.md`, never the normal
   `-draft.md` name.
 - **Banner the top** of the file, before anything else:
   `>>> REFERENCE / STUDY SCAFFOLD: NOT FOR SUBMISSION. Write your own version from this. <<<`
@@ -363,8 +363,8 @@ The student pastes the finished Markdown into a blank Word document. Keep the Ma
   requires it. Plain paragraphs; lists only when the content is genuinely a list. **No emojis, no
   decorative symbols**, except image placeholders.
 - Bold only a key term at its first definition, and sparingly. Sentence case in headings.
-- Single `.md` file, saved in the assignment's folder under the module's `Work/`, e.g.
-  `Modules/ABC1001 - Example Module/Work/A1/`; the module folder is the one under `Modules/`.
+- Single `.md` file, saved in the assignment's folder under the module's `Assignment/`, e.g.
+  `Modules/ABC1001 - Example Module/Assignment/A1/`; the module folder is the one under `Modules/`.
   Create the assignment folder if it doesn't exist. Markdown is normally initial authority; continuing work follows
   the shared authority contract. Current student-designated Word/native work may be authoritative,
   and stale Markdown must never overwrite it.

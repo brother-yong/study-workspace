@@ -5,7 +5,7 @@
 # Nothing in this file asks the model whether it complied: it counts.
 #
 # Usage:
-#   pwsh -File .claude/scripts/check-draft.ps1 -Draft "Modules/ABC1001 - Example Module/Work/A1/draft.md" `
+#   pwsh -File .claude/scripts/check-draft.ps1 -Draft "Modules/ABC1001 - Example Module/Assignment/A1/draft.md" `
 #        [-Module "ABC1001 - Example Module"] [-Target 1500]
 #        [-MinWords 1425] [-MaxWords 1575] [-CountBasis Confirmed]
 #        [-IncludeHeadings] [-IncludeReferences]

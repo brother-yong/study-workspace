@@ -126,7 +126,7 @@ You report the marker; you do not write it into the file.
 
 ## Saved verification evidence
 
-Save `Modules/<module>/Work/<assignment folder>/<name>-fact-check.md` under the shared Verification evidence contract.
+Save `Modules/<module>/Assignment/<assignment folder>/<name>-fact-check.md` under the shared Verification evidence contract.
 Record assessed path, SHA256 and scope, date, brief/approved plan/mode, claim quote/location,
 source URL/path and passage/page, status, searches, citation checks and verified-clean list.
 For Word authority record both Office package and extracted text snapshot hashes.

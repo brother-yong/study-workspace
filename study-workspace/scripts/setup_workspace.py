@@ -74,7 +74,7 @@ changes; it is the only place personal details live.
 | Name (how to address the student) | {g('name')} |
 | University | {g('university')} |
 | Course or major | {g('course')} |
-| English variety | {g('language')} |
+| English variety | {str(a.get('language') or '').strip() or 'British English'} |
 | Default referencing style | {g('citation_style')} |
 | Cover page | {g('cover_page')} |
 | Own writing samples | {g('writing_samples')} |
@@ -133,6 +133,8 @@ def selftest():
         assert (t / "Modules" / "ABC1001 - Intro Testing" / "ABC1001 Module Expert.md").exists()
         assert (t / "Modules" / "Stats Data" / "Stats Data Module Expert.md").exists()
         assert (t / "Modules" / "No Code" / "Slides").is_dir()
+        assert (t / "Modules" / "No Code" / "Assignment").is_dir()
+        assert "| British English |" in (t / ".claude" / "student-profile.md").read_text(encoding="utf-8")
         assert not (t / "Modules" / "No Code" / "TEMPLATE Module Expert.md").exists()
         assert "{{MODULE_ROWS}}" not in (t / "Workflow.md").read_text(encoding="utf-8")
         _, skipped = build(a, t)  # second run must not overwrite anything

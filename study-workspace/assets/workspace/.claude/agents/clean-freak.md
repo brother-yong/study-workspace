@@ -159,7 +159,7 @@ the standards are silent, copy the sibling tables in the workbook itself.
      count of `<<<` markers, same notes text.
    - HTML: same visible text and links, scripts byte-identical, diff shows CSS and classes only.
 8. **On any failed check,** copy the backup over the file and say so.
-9. **Log.** If the file sits under `Modules/<module>/Work/`, append to `Modules/<module>/Work/<assignment folder>/<name>-changes.md`
+9. **Log.** If the file sits under `Modules/<module>/Assignment/`, append to `Modules/<module>/Assignment/<assignment folder>/<name>-changes.md`
    per `.claude/pipeline-rules.md`: heading `## clean-freak, <date>`, then one line of what changed
    and why.
 
